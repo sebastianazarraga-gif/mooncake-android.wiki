@@ -1,7 +1,7 @@
 
 ***
 
-<img width="1215" height="288" alt="Untitled6_20260925192412" src="https://github.com/user-attachments/assets/7a735949-567c-4d43-9908-0a290f27d1f0" />
+<img width="100%" height="100%" alt="Untitled6_20260925192412" src="https://github.com/user-attachments/assets/7a735949-567c-4d43-9908-0a290f27d1f0" />
 
 ***
 
