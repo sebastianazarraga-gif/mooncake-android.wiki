@@ -30,7 +30,9 @@
 
 ## MOBILE SETUP
 1. Install the Mooncake App on your phone.
-<img width="100%" height="100%" alt="Screen_Recording_20260925_180003_Mooncake-ezgif com-video-to-gif-converter" src="https://github.com/user-attachments/assets/dfd8232d-79ee-4c9d-a077-4585866fea70" />
+
+
+<img width="auto" height="auto" alt="1000070026-ezgif com-video-to-gif-converter (1)" src="https://github.com/user-attachments/assets/8e9f8cbd-bf47-4102-85bc-1010c753a808" />
 
 
 
