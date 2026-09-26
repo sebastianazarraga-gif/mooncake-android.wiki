@@ -1,7 +1,11 @@
 
+
 ***
 
-<img width="100%" height="100%" alt="Untitled6_20260925192412" src="https://github.com/user-attachments/assets/7a735949-567c-4d43-9908-0a290f27d1f0" />
+<picture>
+  <source media="(max-width: 768px)" srcset="https://github.com/user-attachments/assets/d2fb17d1-8278-433f-9d20-53c24199ffb2">
+  <img src="https://github.com/user-attachments/assets/7a735949-567c-4d43-9908-0a290f27d1f0" alt="Guide animation" width="100%" style="height: auto;">
+</picture>
 
 ***
 
