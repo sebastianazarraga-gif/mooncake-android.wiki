@@ -15,7 +15,7 @@
 
 
 <details>
-<summary>Pairing guide</summary>
+<summary><B>Pairing guide<B></summary>
 
 *** 
 ## **PC SETUP**
@@ -39,8 +39,6 @@
 
 </details>
 
-<details>
-<summary>Links</summary>
-[Apollo](https://github.com/ClassicOldSong/Apollo)
+
 
 
