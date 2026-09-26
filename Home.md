@@ -19,18 +19,22 @@
 ## 1. Install Apollo or Sunshine on a Web browser.
 <img width="100%" height="100%" alt="ezgif com-video-to-gif-converter" src="https://github.com/user-attachments/assets/9dc2cfd1-ef5a-4143-acfc-26113510984b" />
 
-## 2. Complete the guide and open Apollo or Sunshine 
+## 2. Complete the guide and open Apollo or Sunshine.
 <img width="100%" height="100%" alt="2026-09-2517-38-32-ezgif com-video-to-gif-converter" src="https://github.com/user-attachments/assets/d2207ffc-540f-45f2-9a34-c9302c8d9023" />
 
 ***
 
 ## MOBILE SETUP
-1. Install the Mooncake App on your phone 
+1. Install the Mooncake App on your phone.
 <img width="100%" height="100%" alt="Screen_Recording_20260925_180003_Mooncake-ezgif com-video-to-gif-converter" src="https://github.com/user-attachments/assets/dfd8232d-79ee-4c9d-a077-4585866fea70" />
 
 
 
 
 </details>
+
+<details>
+<summary>Links</summary>
+[Apollo](https://github.com/ClassicOldSong/Apollo)
 
 
